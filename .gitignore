@@ -22,3 +22,9 @@ __pycache__/
 
 # Backup files
 .gitignore-backup
+
+.venv-linux/
+.venv/
+.myenv/
+__pycache__/
+*.pyc
